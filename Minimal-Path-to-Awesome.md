@@ -1,5 +1,4 @@
-# Minimal Path to Awesome
-
+# Minimal Path to Awesome 
 This page will help you to set up your SharePointDSC test and development environment. 
 
 ## Install Dependencies
@@ -12,6 +11,9 @@ This project has a few minimal dependencies that mus be installed on your develo
 ### PowerShell 
 The minimum PowerShell version required is 4.0, which ships in Windows 8.1 or Windows Server 2012R2 (or higher versions). The preferred version is PowerShell 5.0 or higher, which ships with Windows 10 or Windows Server 2016. This is discussed on the SharePointDsc wiki, but generally PowerShell 5 will run the SharePoint DSC resources faster and with improved verbose level logging.
 
+### Pester
+Pester is used to run the tests. Download and install [Pester](https://github.com/pester/Pester).
+
 ### Node.js & NPM
 Node.js is used to run [gulp based tests](https://github.com/PowerShell/SharePointDsc/wiki/Running%20Gulp%20based%20tests). Install th latest stable version of Node.js or the long-term support (LTS) version on your machine.
 The installation of Node.js includes NPM, the package manager.
@@ -21,12 +23,11 @@ Running tests is based on gulp. Gulp has to be installed globally:
 `npm install -global gulp`
 
 ## Clone the repository
+git clone https://github.com/PowerShell/SharePointDsc.git sharepointdsc
 
-
-## clone the PowerShell DSC Tests repository
-https://github.com/PowerShell/DscResource.Tests
+## Download DscResource.Tests
+Download the latest release of [DscResource.Tests](https://github.com/PowerShell/DscResource.Tests) and extract it to this folder in your local repository: \Modules\SharePointDsc\DscResource.Tests
 
 ## Install all NPM Packages
-
+Once you have the codebase, you need to install the NPm packages. Run the following command:
 `npm install`
-
